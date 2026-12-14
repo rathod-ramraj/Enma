@@ -1,11 +1,7 @@
 import axios from 'axios';
 
-const USE_PROXY =
-  typeof window !== 'undefined' &&
-  (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
-
-export const API_BASE = USE_PROXY ? '/enma-api/api' : 'https://api.enma.lol/api';
-export const USERDATA_BASE = USE_PROXY ? '/enma-api/userdata' : 'https://api.enma.lol/userdata';
+export const API_BASE = '/enma-api/api';
+export const USERDATA_BASE = '/enma-api/userdata';
 
 export const api = axios.create();
 

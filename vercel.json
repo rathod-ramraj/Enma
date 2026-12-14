@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "rewrites": [
+    {
+      "source": "/enma-api/(.*)",
+      "destination": "/api/enma-proxy?__path=$1"
+    },
+    {
+      "source": "/((?!api/|enma-api/|assets/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
